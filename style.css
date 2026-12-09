@@ -232,3 +232,24 @@ h1, h2, h3 { font-family: "Manrope", sans-serif; line-height: 1.16; }
 .foodie-foods b {
   font-size: 20px;
 }
+
+/* FOODIE HUB SCREENSHOT */
+
+.foodie-visual {
+  height: 260px;
+  background: #ffffff;
+}
+
+.foodie-preview {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+@media (max-width: 720px) {
+  .foodie-visual {
+    height: 200px;
+  }
+}
